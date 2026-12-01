@@ -34,10 +34,4 @@ Smart Environment Monitor is an IoT-based system designed to monitor environment
 The system successfully displayed temperature and humidity readings through a local Wi-Fi network without requiring manual page refresh.
 
 ## Documentation
-[View Project Report](docs/SMART ENVIRONMENT MONITOR.pdf)
-
-## Project Information
-- University: Universitas Brawijaya
-- Program: Computer Engineering
-- Course: Microprocessors and Microcontrollers
-- Type: Academic Team Project
+[View Project Report](SMART%20ENVIRONMENT%20MONITOR.pdf)
